@@ -1,0 +1,11 @@
+Empresa,Ticker,Sector principal,ETFs relacionados
+Microsoft,MSFT,Cloud / IA,"QQQ, XLK"
+Alphabet,GOOGL,Search / IA,"QQQ, SPY"
+Amazon,AMZN,AWS / Cloud,"QQQ, SPY"
+Meta Platforms,META,Ads / IA,QQQ
+Oracle,ORCL,Cloud enterprise,XLK
+Salesforce,CRM,SaaS,VGT
+Adobe,ADBE,Software creativo,QQQ
+Palantir Technologies,PLTR,Data / defensa IA,growth ETFs
+ServiceNow,NOW,Automatización,XLK
+Snowflake,SNOW,Data cloud,growth / IA ETFs

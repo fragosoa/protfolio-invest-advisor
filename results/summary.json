@@ -1,0 +1,474 @@
+{
+  "generated_at": "2026-05-15T08:12:33.302597",
+  "total_companies": 39,
+  "results": [
+    {
+      "ticker": "TCEHY",
+      "company": "Tencent",
+      "sector": "China",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "BABA",
+      "company": "Alibaba Group",
+      "sector": "China",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "JD",
+      "company": "JD.com",
+      "sector": "China",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "BIDU",
+      "company": "Baidu",
+      "sector": "China",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "PDD",
+      "company": "PDD Holdings",
+      "sector": "China",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "MSFT",
+      "company": "Microsoft",
+      "sector": "Cloud",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet",
+      "sector": "Cloud",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "AMZN",
+      "company": "Amazon",
+      "sector": "Cloud",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "META",
+      "company": "Meta Platforms",
+      "sector": "Cloud",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "ORCL",
+      "company": "Oracle",
+      "sector": "Cloud",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "CRM",
+      "company": "Salesforce",
+      "sector": "Cloud",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "ADBE",
+      "company": "Adobe",
+      "sector": "Cloud",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "PLTR",
+      "company": "Palantir Technologies",
+      "sector": "Cloud",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "NOW",
+      "company": "ServiceNow",
+      "sector": "Cloud",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "SNOW",
+      "company": "Snowflake",
+      "sector": "Cloud",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "XOM",
+      "company": "Exxon Mobil",
+      "sector": "Energy",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "CVX",
+      "company": "Chevron",
+      "sector": "Energy",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "COP",
+      "company": "ConocoPhillips",
+      "sector": "Energy",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "SLB",
+      "company": "Schlumberger",
+      "sector": "Energy",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "OXY",
+      "company": "Occidental Petroleum",
+      "sector": "Energy",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "AAPL",
+      "company": "Apple",
+      "sector": "HArdware",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "TSLA",
+      "company": "Tesla",
+      "sector": "HArdware",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "NFLX",
+      "company": "Netflix",
+      "sector": "HArdware",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "CSCO",
+      "company": "Cisco Systems",
+      "sector": "HArdware",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "ANET",
+      "company": "Arista Networks",
+      "sector": "HArdware",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "NEM",
+      "company": "Newmont",
+      "sector": "Metals",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "GOLD",
+      "company": "Barrick Gold",
+      "sector": "Metals",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "FNV",
+      "company": "Franco-Nevada",
+      "sector": "Metals",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "WPM",
+      "company": "Wheaton Precious Metals",
+      "sector": "Metals",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "sector": "Tech",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "AMD",
+      "company": "Advanced Micro Devices",
+      "sector": "Tech",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "AVGO",
+      "company": "Broadcom",
+      "sector": "Tech",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "TSM",
+      "company": "Taiwan Semiconductor Manufacturing Company",
+      "sector": "Tech",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "ASML",
+      "company": "ASML Holding",
+      "sector": "Tech",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "QCOM",
+      "company": "Qualcomm",
+      "sector": "Tech",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "INTC",
+      "company": "Intel",
+      "sector": "Tech",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "MU",
+      "company": "Micron Technology",
+      "sector": "Tech",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "SMCI",
+      "company": "Super Micro Computer",
+      "sector": "Tech",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    },
+    {
+      "ticker": "ARM",
+      "company": "Arm Holdings",
+      "sector": "Tech",
+      "periods": {
+        "5d": "ok (29 bars)",
+        "1wk": "ok (5 bars)",
+        "1mo": "ok (23 bars)",
+        "6mo": "ok (124 bars)"
+      },
+      "news": "ok (10 articles)"
+    }
+  ]
+}

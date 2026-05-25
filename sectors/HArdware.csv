@@ -1,0 +1,6 @@
+Empresa,Ticker,Sector principal,ETFs relacionados
+Apple,AAPL,Hardware / ecosistema,"QQQ, XLK"
+Tesla,TSLA,EV / IA,"ARKQ, QQQ"
+Netflix,NFLX,Streaming,QQQ
+Cisco Systems,CSCO,Redes,XLK
+Arista Networks,ANET,Networking IA,SMH indirectamente

@@ -1,0 +1,11 @@
+Empresa,Ticker,Sector principal,ETFs donde aparece fuerte
+NVIDIA,NVDA,IA / GPUs,"SMH, SOXL, QQQ"
+Advanced Micro Devices,AMD,Chips / IA,"SMH, SOXL"
+Broadcom,AVGO,Semiconductores,"SMH, XLK"
+Taiwan Semiconductor Manufacturing Company,TSM,Foundry chips,"SMH, EWT"
+ASML Holding,ASML,Litografía EUV,SMH
+Qualcomm,QCOM,Chips móviles,"SOXX, XLK"
+Intel,INTC,CPUs / fabs,SMH
+Micron Technology,MU,Memoria,SMH
+Super Micro Computer,SMCI,Servidores IA,SMH
+Arm Holdings,ARM,Arquitectura CPU,IA / semis

@@ -1,0 +1,41 @@
+Sector,Ticker,Company,Score_Momentum_5d,Score_Trend_1mo,Score_Trend_6mo,Score_Volume,Score_News,Composite_Score,Decision,Rationale,Allocation_Pct,Amount_USD
+HArdware,CSCO,Cisco Systems,9.00,9.50,10.00,6.50,9.00,9.12,GO,Record $15.8B revenue AI orders doubled; strong 6-month uptrend; upgraded by 6 firms,11.06,22.12
+Energy,XOM,Exxon Mobil,9.50,8.00,10.00,6.00,7.00,8.53,GO,Iran war drives oil demand; 32% 6mo gain; price above all MAs rising trend,8.07,16.14
+Energy,OXY,Occidental Petroleum,8.50,8.00,10.00,4.00,6.50,8.00,GO,Buffett-backed; 42% 6mo rally; beats Q1 guidance; price above all MAs,7.57,15.14
+Tech,NVDA,NVIDIA,6.50,9.50,9.00,4.50,8.00,7.90,GO,H200 China approvals; $5.5T valuation; dominant AI; strong 1mo and 6mo trend,9.59,19.18
+Energy,COP,ConocoPhillips,9.00,7.00,9.00,4.50,6.50,7.67,GO,5.98% 5d gain; 38.8% 6mo rally; Norway Ekofisk redevelopment approved,7.26,14.52
+Cloud,GOOGL,Alphabet,4.50,9.50,10.00,4.00,7.50,7.53,GO,40% 6mo gain; Anthropic stake nearing $1T; record yen bond; Bill Ackman buying,9.14,18.28
+Energy,SLB,Schlumberger,5.50,9.00,10.00,4.00,6.50,7.50,GO,57% 6mo surge; oilfield services benefiting from Hormuz disruption; rising MAs,7.10,14.20
+HArdware,AAPL,Apple,5.50,9.50,8.00,4.00,6.50,7.12,GO,12% monthly gain; iPhone sales unstoppable; above all MAs with rising slopes,8.63,17.26
+Tech,AVGO,Broadcom,4.50,9.00,9.00,4.50,7.00,7.12,GO,25% 6mo gain; above all MAs rising; AI custom chip leader; named top buy,8.63,17.26
+China,JD,JD.com,6.00,7.00,8.00,6.00,6.50,6.82,GO,Hit 2026 high on Trump China visit; 12.7% 6mo gain; above MA10 and MA30,8.28,16.56
+Cloud,SNOW,Snowflake,8.00,9.00,4.50,6.00,5.50,6.80,GO,Strong 5d momentum; 7% monthly gain; AI data cloud 30% product revenue growth,8.24,16.48
+China,BIDU,Baidu,0.00,7.00,8.00,6.50,6.00,5.30,GO,Conditional GO; 13% monthly gain; chip unit $14.7B IPO; above MA30 in 6mo,6.43,12.86
+Tech,ARM,Arm Holdings,5.50,7.00,9.00,5.50,7.00,6.97,NO-GO,Tech sector already has 2 GOs; conditional score blocked by sector cap,0.00,0.00
+Energy,CVX,Chevron,7.50,6.00,7.50,4.50,7.00,6.75,NO-GO,Energy sector at 30% cap with 4 GOs; sector cap exceeded,0.00,0.00
+Tech,MU,Micron Technology,1.00,8.50,10.00,6.50,7.00,6.58,NO-GO,Tech sector already has 2 GOs; conditional score blocked by sector cap,0.00,0.00
+Tech,AMD,Advanced Micro Devices,1.00,8.50,10.00,4.50,6.50,6.30,NO-GO,Tech sector at cap; score 6.30 conditional but sector full,0.00,0.00
+Cloud,ORCL,Oracle,3.50,9.50,6.00,4.50,7.00,6.25,NO-GO,Cloud sector at 2 GOs; conditional score blocked by sector cap,0.00,0.00
+HArdware,TSLA,Tesla,4.00,8.00,7.50,4.00,5.50,6.10,NO-GO,HArdware sector at 2 GOs; conditional score blocked by sector cap,0.00,0.00
+Tech,TSM,Taiwan Semiconductor Manufacturing Company,4.50,6.00,7.50,5.00,6.50,5.97,NO-GO,Tech sector at cap; Taiwan geopolitical risk (Xi warns of conflict),0.00,0.00
+Tech,QCOM,Qualcomm,0.80,7.00,8.00,6.50,6.00,5.50,NO-GO,Tech sector at cap; sharp -15% weekly decline despite solid fundamentals,0.00,0.00
+Tech,ASML,ASML Holding,2.00,5.00,9.00,4.50,6.50,5.42,NO-GO,Tech sector at cap; weak short-term momentum despite strong 6mo trend,0.00,0.00
+China,BABA,Alibaba Group,1.50,5.00,2.50,6.50,5.50,3.72,NO-GO,Score below 5.0; 15% 6mo decline; price below all MAs,0.00,0.00
+Cloud,MSFT,Microsoft,6.50,5.50,3.50,4.50,6.00,5.22,NO-GO,Cloud sector at cap; 17% 6mo decline; UK antitrust probe headwind,0.00,0.00
+Tech,INTC,Intel,0.00,7.00,9.00,5.50,4.00,5.15,NO-GO,Tech sector at cap; insider selling; -16% weekly drop; bubble warning from analysts,0.00,0.00
+Cloud,NOW,ServiceNow,6.50,4.50,3.00,5.50,5.50,4.88,NO-GO,Score below 5.0; 44% 6mo decline is structural; price below MA30 long-term,0.00,0.00
+Cloud,META,Meta Platforms,4.50,3.50,5.00,4.00,6.00,4.55,NO-GO,AUTO NO-GO: price below MA30 and MA30 falling; 6mo structural downtrend,0.00,0.00
+HArdware,ANET,Arista Networks,6.00,2.50,4.00,4.00,6.50,4.50,NO-GO,AUTO NO-GO: price below MA30 and MA30 falling; monthly and 6mo downtrend,0.00,0.00
+Cloud,AMZN,Amazon,2.50,4.50,5.50,3.00,6.50,4.40,NO-GO,Score below 5.0; -3% 5d decline; price below MA5 and MA10 on 6mo chart,0.00,0.00
+Tech,SMCI,Super Micro Computer,0.00,7.00,5.00,4.50,4.50,4.12,NO-GO,Score below 5.0; profit quality concerns; cash flow strain; -11% weekly,0.00,0.00
+Metals,NEM,Newmont,0.50,4.00,6.50,4.50,5.50,4.03,NO-GO,Score below 5.0; -9% weekly; price below all MAs despite 6mo underlying gain,0.00,0.00
+Metals,FNV,Franco-Nevada,1.00,2.00,6.50,4.00,6.50,3.75,NO-GO,Score below 5.0; -11% monthly decline; price below MA30 despite record Q1,0.00,0.00
+Metals,WPM,Wheaton Precious Metals,1.00,2.00,6.50,3.00,5.50,3.50,NO-GO,Score below 5.0; -12% monthly and -10% weekly despite record Q1 earnings,0.00,0.00
+HArdware,NFLX,Netflix,6.00,1.50,1.00,4.00,5.50,3.35,NO-GO,AUTO NO-GO: price below MA30 and MA30 falling; 20% 6mo structural decline,0.00,0.00
+Cloud,ADBE,Adobe,4.00,3.50,0.50,3.00,5.50,3.12,NO-GO,AUTO NO-GO: price below MA30 and MA30 falling; 25% 6mo structural decline,0.00,0.00
+Cloud,CRM,Salesforce,3.00,3.50,0.50,4.50,5.00,2.95,NO-GO,AUTO NO-GO: price below MA30 and MA30 falling; 27% 6mo structural downtrend,0.00,0.00
+Cloud,PLTR,Palantir Technologies,4.00,1.00,1.00,4.50,6.50,2.92,NO-GO,AUTO NO-GO: price below MA30 and MA30 falling; 22% 6mo structural downtrend,0.00,0.00
+Metals,GOLD,Barrick Gold,0.00,0.00,6.00,4.50,5.50,2.77,NO-GO,AUTO NO-GO: price below MA30 and MA30 falling; -14% weekly sharp decline,0.00,0.00
+China,TCEHY,Tencent,3.00,1.00,0.50,4.50,5.50,2.40,NO-GO,AUTO NO-GO: price below MA30 and MA30 falling; 27% 6mo structural decline,0.00,0.00
+China,PDD,PDD Holdings,1.00,1.00,0.50,4.50,5.00,1.82,NO-GO,AUTO NO-GO: price below MA30 and MA30 falling; 27% 6mo structural downtrend,0.00,0.00
+TOTAL,-,-,,,,,,,,,100.00,200.00
