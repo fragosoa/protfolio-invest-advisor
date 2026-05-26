@@ -1,0 +1,48 @@
+{
+  "date": "2026-05-25",
+  "regime": "BULL",
+  "vix": 16.59000015258789,
+  "spy_above_ma200": true,
+  "regime_notes": [
+    "SPY above MA50 & MA200, VIX=16.6 < 20"
+  ],
+  "beta": 1.0,
+  "volatility": 60.62,
+  "risk_profile": "Balanced \u2014 market-correlated with diversified sector mix.",
+  "sector_exposure": {
+    "Tech": 30.0,
+    "Energy": 27.05,
+    "HArdware": 13.99,
+    "Cloud": 12.45,
+    "China": 11.6,
+    "Metals": 4.73
+  },
+  "stress": [
+    {
+      "scenario": "Recession shock (-15%)",
+      "loss_usd": 29.95,
+      "loss_pct": 14.97
+    },
+    {
+      "scenario": "Tech selloff (-20%)",
+      "loss_usd": 19.19,
+      "loss_pct": 9.59
+    },
+    {
+      "scenario": "Energy collapse (-30%)",
+      "loss_usd": 16.23,
+      "loss_pct": 8.11
+    },
+    {
+      "scenario": "Rate spike (+2%)",
+      "loss_usd": 10.45,
+      "loss_pct": 5.22
+    },
+    {
+      "scenario": "China selloff (-20%)",
+      "loss_usd": 4.64,
+      "loss_pct": 2.32
+    }
+  ],
+  "cash_usd": 0.0
+}
