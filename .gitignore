@@ -1,1 +1,94 @@
+# ── Environment & secrets ──────────────────────────────────────────────────────
+.env
+*.env
+.env.*
+!.env.example
 
+# ── Generated results (large binary/data files) ────────────────────────────────
+results/*/
+results/**/*.csv
+results/**/*.png
+results/**/*.json
+results/summary.json
+results/summary.md
+
+# Keep results folder itself in repo (for the README reference)
+!results/.gitkeep
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env/
+.virtualenv/
+.pyenv/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+MANIFEST
+.eggs/
+
+# ── macOS ────────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.AppleDouble
+.LSOverride
+Icon
+
+# ── IDE & editors ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.project
+.settings/
+*.iml
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+logs/
+*.log
+*.log.*
+
+# ── Jupyter notebooks (checkpoints) ───────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Data & cache ──────────────────────────────────────────────────────────────
+*.csv
+!sectors/*.csv
+
+# Cached fundamentals inside results (covered by results/**/ above)
+# But also catch any stray cache files
+*.cache
+.cache/
+*.pkl
+*.parquet
+*.feather
+*.h5
+*.hdf5
+
+# ── Root-level one-off files (legacy, before refactor) ────────────────────────
+AAPL_*.csv
+AAPL_*.png
+AAPL_news.json
